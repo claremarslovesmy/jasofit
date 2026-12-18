@@ -16,6 +16,11 @@
       $("go").textContent = LBL[mode];
     };
   });
+  if (C.aiReady === false) {
+    var n = document.createElement("div"); n.className = "err"; n.style.marginTop = "0"; n.style.marginBottom = "14px";
+    n.innerHTML = 'AI 작성·첨삭은 오픈 준비 중입니다. 지금은 <a href="./check.html">문장 점검기</a>, <a href="./counter.html">글자수 세기</a>, <a href="./guide/">작성 가이드</a>를 무료로 쓸 수 있습니다.';
+    $("f").parentNode.insertBefore(n, $("f").parentNode.firstChild);
+  }
   // 요금·결제
   document.querySelectorAll(".fl").forEach(function(e){ e.textContent = C.freeLimit; });
   document.querySelectorAll(".pl").forEach(function(e){ e.textContent = C.proLimit; });

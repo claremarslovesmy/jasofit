@@ -3,6 +3,7 @@ window.JF = {
   name: "자소서핏",
   url: "https://claremarslovesmy.github.io/jasofit",          // 배포 주소
   api: "https://cissoibkkwcixtiftobw.supabase.co/functions/v1/generate",
+  aiReady: false,           // AI 키를 넣은 뒤 true로 바꾸면 "오픈 준비 중" 안내가 사라짐
   checkoutUrl: "",          // Creem 결제 링크 (예: https://www.creem.io/payment/prod_xxx). 비어 있으면 '오픈 준비 중' 표시
   price: "월 9,900원",
   checkoutUrl7: "",         // 7일 이용권 결제 링크 (Creem 단건 상품, 라이선스 유효기간 7일). 비어 있으면 7일권 칸을 숨김

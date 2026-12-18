@@ -12,7 +12,7 @@
 
 ## 오픈 전 남은 일 (본인 명의 필요)
 1. GitHub에 공개 저장소 `jasofit` 만들기 → 이 폴더 내용을 올리면 자동 배포
-   (Settings → Pages → Source: GitHub Actions)
+   (main에 올리면 `site/`가 gh-pages 브랜치로 자동 게시됨)
 2. Anthropic API 키 발급·크레딧 충전 → Supabase 대시보드 › Edge Functions › Secrets 에 `ANTHROPIC_API_KEY`
 3. Creem 가입 → 상품(월 9,900원 구독, License key 켜기) 생성 → 결제 링크를 `site/config.js`의 `checkoutUrl`에,
    API 키를 Supabase Secrets `CREEM_API_KEY`에
